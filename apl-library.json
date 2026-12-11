@@ -1,0 +1,20 @@
+{
+  "name": "minizinc",
+  "package": "minizinc",
+  "version": "1.0.0",
+  "title": "مكتبة minizinc للغة APL",
+  "description": "مكتبة minizinc للغة APL. كلمات عربية للغة APL تلف حزمة minizinc.",
+  "entry": "minizinc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "minizinc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "minizinc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-minizinc"
+}
