@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة minizinc للغة APL
 
 مكتبة minizinc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `minizinc`.
